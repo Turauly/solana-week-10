@@ -1,0 +1,31 @@
+{
+  "name": "solana-week-10",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "w8:init": "ts-node scripts/w08_init_vault.ts",
+    "w9:deposit": "ts-node scripts/w09_deposit.ts",
+    "w10:withdraw": "ts-node scripts/w10_withdraw.ts"
+  },
+  "dependencies": {
+    "@coral-xyz/anchor": "0.31.1",
+    "@raydium-io/raydium-sdk-v2": "0.2.87-alpha",
+    "@solana/spl-token": "0.4.13",
+    "@solana/web3.js": "1.98.2",
+    "bn.js": "5.2.1",
+    "bs58": "6.0.0",
+    "decimal.js": "10.5.0"
+  },
+  "devDependencies": {
+    "@types/bn.js": "5.1.6",
+    "@types/chai": "4.3.20",
+    "@types/mocha": "10.0.10",
+    "@types/node": "22.15.3",
+    "chai": "4.5.0",
+    "mocha": "10.8.2",
+    "prettier": "3.5.3",
+    "ts-mocha": "10.1.0",
+    "ts-node": "10.9.2",
+    "typescript": "5.8.3"
+  }
+}
